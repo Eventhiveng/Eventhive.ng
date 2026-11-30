@@ -214,7 +214,10 @@ $(document).ready(() => {
       nextEl: ".speakers-next",
       prevEl: ".speakers-prev",
     },
-    autoplay: { delay: 4000 },
+    autoplay: {
+      delay: 4000,
+      pauseOnMouseEnter: true,
+    },
     breakpoints: {
       0: { slidesPerView: 1, slidesPerGroup: 1 },
       576: { slidesPerView: 2, slidesPerGroup: 2 },
